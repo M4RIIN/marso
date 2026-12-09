@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://marsolliervideo.fr/sitemap.xml

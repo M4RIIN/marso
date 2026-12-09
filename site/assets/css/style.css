@@ -1093,3 +1093,20 @@ body.lecteur-ouvert { overflow: hidden; }
 .offre--marques .lien { margin-top: 2px; }
 .offre--marques .pastille-motion { margin-top: 14px; }
 .offre--creatif .lien { margin-top: auto; }
+
+.bandeau-cookies {
+  position: fixed; z-index: 90; left: 20px; bottom: 20px; width: min(420px, calc(100vw - 40px));
+  display: flex; flex-direction: column; gap: 10px; padding: 22px 24px;
+  background: var(--papier); color: var(--encre); border: 1px solid var(--trait); border-radius: var(--rayon);
+  box-shadow: 0 12px 40px rgba(27, 25, 23, .18);
+}
+.bandeau-cookies__titre { margin: 0; font-family: var(--titre); font-weight: var(--titre-poids); font-size: 20px; }
+.bandeau-cookies__texte { margin: 0; font-size: 15px; line-height: 1.55; }
+.bandeau-cookies__texte a { color: var(--bordeaux); text-decoration: underline; text-underline-offset: 3px; }
+.bandeau-cookies__actions { display: flex; gap: 12px; margin-top: 6px; }
+.bandeau-cookies__actions .btn { flex: 1; min-height: 44px; justify-content: center; }
+@media (max-width: 600px) {
+  .bandeau-cookies { left: 12px; right: 12px; bottom: 12px; width: auto; }
+}
+.gerer-cookies { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; }
+.gerer-cookies:focus-visible { outline: 2px solid var(--or); outline-offset: 3px; }
